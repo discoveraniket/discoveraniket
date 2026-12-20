@@ -17,7 +17,7 @@ I build AI integrations, workflow automations, and document/local AI tools in Py
 | :--- | :--- | :--- |
 | [LitSift](https://github.com/discoveraniket/LitSift) ([live](https://litsift.onrender.com/)) | AI-assisted literature workbench for reading PDFs/Markdown and extracting structured evidence with provenance tracking. Supports local providers like Ollama and LM Studio. | TypeScript, React, Vite |
 | [PubScope](https://github.com/discoveraniket/PubScope) ([live](https://pubscope.streamlit.app/)) | Searchable clinical bacteriophage directory that helps researchers match MDR pathogens to peer-reviewed phages and contact authors directly. | Python, Streamlit, Plotly |
-| [ali-internet-xerox](https://github.com/discoveraniket/ali-internet-xerox) | Bilingual web-to-counter print desk for a local service shop—document uploads, dynamic UPI QR billing, WhatsApp alerts, and a live SSE workstation. | JavaScript, Node.js |
+| [ali-internet-xerox](https://github.com/discoveraniket/ali-internet-xerox) ([live](https://aliinternet.onrender.com/)) | Bilingual web-to-counter print desk for a local service shop—document uploads, dynamic UPI QR billing, WhatsApp alerts, and a live SSE workstation. | JavaScript, Node.js |
 | [autoWeb](https://github.com/discoveraniket/autoWeb) | Closed-source, pay-per-use tool that automates Excel-to-web-portal data entry with Playwright, live logging, and encrypted offline quota licensing. | Python, Playwright |
 
 <!-- STATIC: update only when stack or major credentials change -->
