@@ -34,5 +34,5 @@ I build AI integrations, workflow automations, and document/local AI tools in Py
 ## Links
 
 - **Models:** [Hugging Face](https://huggingface.co/discoveraniket) (`Qwen3-VL-8B-Thinking-int4-ov`)
-- **Open source:** [GitLab](https://gitlab.com/discoveraniket) (OpenRGB contributions)
+- **Open source:** [GitLab](https://gitlab.com/discoveraniket) ([OpenRGB MR !3899](https://gitlab.com/CalcProgrammer1/OpenRGB/-/merge_requests/3899))
 - **Hire / inquiries:** [Fiverr](https://www.fiverr.com/aismithaniket) · Open an issue or reach out via Fiverr for small, scoped projects.
